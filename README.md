@@ -26,7 +26,8 @@ government and is not affiliated with any government body.**
 - **Citizen accounts** — email/phone + password login (scrypt) with OTP signup and
   reset, rate-limited.
 - **Operator and admin consoles** (`/op`, `/admin`) — staff work queue with
-  assignment, catalog management, audit log.
+  assignment, applications overview with masked contacts, catalog management,
+  audit log.
 - **Fully bilingual UI** (Hindi default, English + 6 more), dark mode, works at 360 px.
 
 ## Screenshots
