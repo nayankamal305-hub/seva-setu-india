@@ -1,7 +1,22 @@
 {
- "fetched_at": "2027-01-02T07:30:34+00:00",
+ "fetched_at": "2027-01-02T15:06:12+00:00",
  "pipeline": "github-actions",
  "items": [
+  {
+   "uid": "9f46e0b87d84e832",
+   "title": "Chief Technology Officer – 1 Posts",
+   "org": "PSB",
+   "state": "",
+   "kind": "Recruitment",
+   "last_date": "2027-01-18",
+   "issued": "2027-01-02",
+   "link": "https://www.freejobalert.com/articles/psb-chief-technology-officer-cto-recruitment-2027-3096116",
+   "source": "FreeJobAlert (freejobalert.com)",
+   "source_url": "https://www.freejobalert.com/latest-notifications/",
+   "levels": "Graduate",
+   "summary": "PSB · Recruitment · All India · last date 2027-01-18 | Eligibility: Engineering Graduate/MCA or equivalent qualification from a recognised University/Institution.; Mandatory experience: 15 years of experience in relevant areas, viz. Banking-IT related areas / projects involving IT Policy & Planning / Financial Networks & Applications / Financial Information Systems ",
+   "docs": ""
+  },
   {
    "uid": "2626e431905ad1f3",
    "title": "Chief Technology Officer, Chief Artificial Intelligence Officer and More – 4 Posts",
@@ -708,6 +723,21 @@
    "docs": ""
   },
   {
+   "uid": "9b420dd6e34d197b",
+   "title": "Stenographer, Peon/Chaukidar and More – 55 Posts",
+   "org": "RVSKVV",
+   "state": "",
+   "kind": "Recruitment",
+   "last_date": "2027-01-22",
+   "issued": "2027-01-02",
+   "link": "https://www.freejobalert.com/articles/rvskvv-recruitment-2026-apply-online-for-55-stenographer-peon-chaukidar-and-more-posts-3096024",
+   "source": "FreeJobAlert (freejobalert.com)",
+   "source_url": "https://www.freejobalert.com/latest-notifications/",
+   "levels": "Graduate,Postgraduate",
+   "summary": "RVSKVV · Recruitment · All India · last date 2027-01-22 | Eligibility: 2026; Eligibility runs from Class 8 for Peon/Chaukidar to a Master's degree with 55% for Technical Assistant (T-4) and Head Clerk, with Indian citizenship and knowledge of Hindi for all.; Post; Qualification Required; Technical Assistant (T-4); Master's degree (or M.Tech./M.E.) with minimum 55% or e",
+   "docs": ""
+  },
+  {
    "uid": "e9fa763b2aeb562c",
    "title": "Associate Professor, Professor and More – 13 Posts",
    "org": "RVSKVV",
@@ -871,36 +901,6 @@
    "levels": "Diploma,Graduate,Postgraduate",
    "summary": "NTPC · Recruitment · All India · last date 2027-01-12 | Eligibility: Qualification; Full-time Bachelor's Degree in Mass Communication / Mass Communication & Journalism / Journalism / Advertising & Public Relations with at least 60% marks; Or Full-time Post Graduate Degree / Post Graduate Diploma in Mass Communication / Mass Communication & Journalism / Journalism / A",
    "docs": "while applying online."
-  },
-  {
-   "uid": "08ca67c5daccd4d0",
-   "title": "Judicial Member, Technical Member – 18 Posts",
-   "org": "MCA",
-   "state": "",
-   "kind": "Recruitment",
-   "last_date": "2027-01-21",
-   "issued": "2026-12-29",
-   "link": "https://www.freejobalert.com/articles/mca-recruitment-2026-judicial-member-technical-member-3090754",
-   "source": "FreeJobAlert (freejobalert.com)",
-   "source_url": "https://www.freejobalert.com/latest-notifications/",
-   "levels": "",
-   "summary": "MCA · Recruitment · All India · last date 2027-01-21 | Eligibility: Previous Papers; Exam Pattern; Selection Process; Written Marks; Interview Results; Free Practice ▾; Free Mock Test; Daily Quiz",
-   "docs": ""
-  },
-  {
-   "uid": "97f555b3b7417c2b",
-   "title": "Joint Director, Senior Manager and More – 34 Posts",
-   "org": "FSSAI",
-   "state": "",
-   "kind": "Recruitment",
-   "last_date": "2027-01-22",
-   "issued": "2026-12-28",
-   "link": "https://www.freejobalert.com/articles/fssai-recruitment-2026-apply-offline-for-34-joint-director-senior-manager-and-more-posts-3094622",
-   "source": "FreeJobAlert (freejobalert.com)",
-   "source_url": "https://www.freejobalert.com/latest-notifications/",
-   "levels": "",
-   "summary": "FSSAI · Recruitment · All India · last date 2027-01-22 | Eligibility: Previous Papers; Exam Pattern; Selection Process; Written Marks; Interview Results; Free Practice ▾; Free Mock Test; Daily Quiz",
-   "docs": ""
   }
  ],
  "errors": [
